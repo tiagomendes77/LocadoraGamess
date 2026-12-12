@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LocadoraGamesApp/LocadoraGamesApp.csproj" />
+  <Project Path="LocadoraGamesDomain/LocadoraGamesDomain.csproj" />
+  <Project Path="LocadoraGamesRepository/LocadoraGamesRepository.csproj" />
+  <Project Path="LocadoraGamesService/LocadoraGamesService.csproj" />
+  <Project Path="LocadoraGamesTest/LocadoraGamesTest.csproj" />
+</Solution>
